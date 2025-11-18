@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Quicksand:wght@300..700&display=swap');
+
+/* ======= CONFIGURAÇÕES GERAIS do project======= */
+body {
+    background: linear-gradient(to bottom, #B20FDA, hsl(253, 88%, 20%), #000000);
+    min-height: 100vh;
+    margin: 0;
+    color: #fff;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+/* ======= CABEÇALHO do projetox da mare ======= */
+header {
+    background-color: #111;
+    padding: 20px;
+}
+
+#container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+/* div brand cabeçalho principal */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-logo .logo {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.texto-logo .tagline {
+    margin: 2px 0 0 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 300;
+    letter-spacing: 3px;
+    transition: 0.8s;
+}
+
+#header h1:hover {
+    letter-spacing: 3px;
+    transition: 0.8s;
+}
+
+.logo-img {
+    width: 56px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* ======= NAVEGAÇÃO ======= */
+nav #navegacao {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    font-family: 'Quicksand', sans-serif;
+}
+
+#navegacao li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#navegacao li a:hover {
+  background: rgba(178,15,218,0.25);
+  transform: translateY(-2px);
+}
+
+
+
+
+/* ======= CAMPO DE BUSCA ======= */
+input[type="text"] {
+    border-radius: 5rem;
+    background: #a200ff7c;
+    opacity: 0.7;
+    width: 50%;
+    outline: none;
+    padding: 1rem;
+    border: 1px solid transparent;
+    color: #000;
+    transition: all 0.2s ease-in-out;
+}
+
+input:focus {
+    border: 5px solid #9901ffb9;
+    box-shadow: 0 0 10px #9901ffb9;
+}
+
+/* ======= CONTEÚDO PRINCIPAL ======= */
+.main-content {
+    padding: 20px 0;
+}
+
+main {
+    padding: 25px 0;
+}
+
+h1 {
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 36px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+p{
+    text-align: center;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 18px;
+    color: #cccccc;
+    display: flex;
+    justify-content: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+#texto-premium {
+    font-size: 143px;
+    color: #ffdd00;
+    font-weight: 600;
+}
+
+/* ======= CARDS ======= */
+.filmes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background-color: #1A0662;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 0 15px #B20FDA;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+.card .thumb {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.card-principal {
+    width: 950px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 12px;
+    max-width: 100%;
+    box-shadow: 0 0 15px #B20FDA;
+    opacity: 0.9;
+    transition: transform 1s ease-in-out;
+}
+
+.card-principal:hover {
+    transform: scale(1.02);
+}
+
+/* ======= VÍDEO ======= */
+video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ======= TEXTOS ======= */
+h2 {
+    color: #fff;
+}
+
+p {
+    color: #ccc;
+}
+
+
+
+.site-footer {
+  text-align: center;
+  padding: 24px 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 700px) {
+    #topo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav #navegacao {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 12px;
+        gap: 10px;
+    }
+
+    .texto-logo .logo {
+        font-size: 22px;
+    }
+
+    .logo-img {
+        width: 48px;
+    }
+}

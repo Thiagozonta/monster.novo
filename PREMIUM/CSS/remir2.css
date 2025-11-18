@@ -1,0 +1,243 @@
+:root {
+  --purple-1: #B20FDA;
+  --purple-2: #1A0662;
+  --black: #000000;
+  --muted: #ccc;
+  --glass: rgba(255,255,255,0.03);
+}
+
+body {
+  background: linear-gradient(to bottom, var(--purple-1) 0%, var(--purple-2) 50%, var(--black) 100%);
+  color: #fff;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  position: relative;
+  padding: 20px 0;
+  background-color: #000000;
+}
+
+header .fundont {
+  position: absolute;
+  inset: 0;
+  background-image: url('imagens/fundont.png');
+  background-repeat: repeat-x;
+  background-position: center top;
+  background-size: auto 100%;
+  opacity: 0.14;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#container {
+  width: 80%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+#topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-logo .logo {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.texto-logo .tagline {
+    margin: 2px 0 0 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 300;
+    letter-spacing: 3px;
+    transition: 0.8s;
+}
+
+#header h1:hover {
+    letter-spacing: 3px;
+    transition: 0.8s;
+}
+
+.logo-img {
+    width: 56px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* ===== NAV ===== */
+#navegacao {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+#navegacao li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#navegacao li a:hover {
+  background: rgba(178,15,218,0.25);
+  transform: translateY(-2px);
+}
+
+/* ===== HERO ===== */
+.premium-hero {
+  text-align: center;
+  padding: 56px 0;
+  background: linear-gradient(180deg, rgba(178,15,218,0.05), transparent 40%);
+}
+
+.premium-hero h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.premium-hero p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* ===== PLANS ===== */
+.plans {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1120px;
+  margin: 28px auto 64px;
+  padding: 0 8px;
+}
+
+.plan-card {
+  width: 300px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(26,6,98,0.28);
+}
+
+.plan-card.featured {
+  border: 2px solid rgba(178,15,218,0.22);
+  background: linear-gradient(180deg, rgba(26,6,98,0.88), rgba(26,6,98,0.78));
+}
+
+.plan-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.price .period {
+  font-size: 14px;
+  color: var(--muted);
+  margin-left: 6px;
+}
+
+.plan-features {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.plan-features li {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(26,6,98,0.16);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--purple-1), var(--purple-2));
+  box-shadow: 0 8px 24px rgba(178,15,218,0.12);
+}
+
+/* ===== cabeçalho final autos-direitos===== */
+.site-footer {
+  text-align: center;
+  padding: 24px 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  #container {
+    width: 92%;
+  }
+
+  #topo {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .plans {
+    gap: 16px;
+  }
+
+  .plan-card {
+    width: 100%;
+    max-width: 520px;
+  }
+}
